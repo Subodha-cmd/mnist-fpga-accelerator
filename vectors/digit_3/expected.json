@@ -1,0 +1,18 @@
+{
+  "test_index": 18,
+  "true_label": 3,
+  "fixed_prediction": 5,
+  "scores": [
+    -530180,
+    -121780,
+    -218478,
+    -87791,
+    -595503,
+    -75581,
+    -420540,
+    -833539,
+    -265500,
+    -508320
+  ],
+  "convolution_saturations": 0
+}

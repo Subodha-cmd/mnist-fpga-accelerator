@@ -1,0 +1,52 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Downloaded MNIST dataset
+data/
+
+# Quartus build products
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.qws
+*.smsg
+*.sof
+*.pof
+*.jic
+*.rpt
+*.summary
+
+# Generated Qsys system; regenerate from jtag_link.qsys
+jtag_link/
+*.sopcinfo
+
+# ModelSim generated files
+work/
+sim/work/
+*.wlf
+transcript
+vsim_stacktrace.vstf
+*.vstf
+
+# Temporary files
+*.bak
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+
+# Keep selected trained-model and measurement artifacts
+outputs/*
+!outputs/cnn_best.pth
+!outputs/metrics.json
+!outputs/fixed_metrics.json
+!outputs/training_log.csv
+!outputs/benchmark_results.json
+!outputs/benchmark_samples.csv
+# Qsys editor cache
+.qsys_edit/

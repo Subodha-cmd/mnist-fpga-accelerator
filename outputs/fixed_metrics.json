@@ -1,0 +1,8 @@
+{
+  "test_images": 10000,
+  "float_accuracy": 95.35,
+  "fixed_accuracy": 95.41,
+  "prediction_agreement": 99.78,
+  "convolution_saturations": 0,
+  "accuracy_change_percentage_points": 0.060000000000002274
+}

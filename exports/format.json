@@ -1,0 +1,98 @@
+{
+  "checkpoint_sha256": "e09f18fa5915f4d3768836468908acf2a0e2c36a2d12776696c000ec2ba0770b",
+  "checkpoint_epoch": 8,
+  "fraction_bits": 8,
+  "weight_scale": 256,
+  "activation_scale": 256,
+  "bias_scale": 65536,
+  "weight_bits": 16,
+  "activation_bits": 16,
+  "bias_bits": 32,
+  "accumulator_bits": 40,
+  "parameter_rounding": "nearest_ties_to_even",
+  "weight_order": "output_channel,input_channel,kernel_y,kernel_x",
+  "fc_order": "output_class,input_feature",
+  "flatten_order": "channel,y,x",
+  "parameters": {
+    "conv1_weight": {
+      "shape": [
+        3,
+        1,
+        5,
+        5
+      ],
+      "count": 75,
+      "bits": 16,
+      "scale": 256,
+      "float_min": -0.6234607100486755,
+      "float_max": 0.6531760692596436,
+      "integer_min": -160,
+      "integer_max": 167
+    },
+    "conv1_bias": {
+      "shape": [
+        3
+      ],
+      "count": 3,
+      "bits": 32,
+      "scale": 65536,
+      "float_min": -0.0007328151259571314,
+      "float_max": 0.0379510335624218,
+      "integer_min": -48,
+      "integer_max": 2487
+    },
+    "conv2_weight": {
+      "shape": [
+        3,
+        3,
+        5,
+        5
+      ],
+      "count": 225,
+      "bits": 16,
+      "scale": 256,
+      "float_min": -0.36753877997398376,
+      "float_max": 0.44279366731643677,
+      "integer_min": -94,
+      "integer_max": 113
+    },
+    "conv2_bias": {
+      "shape": [
+        3
+      ],
+      "count": 3,
+      "bits": 32,
+      "scale": 65536,
+      "float_min": -0.3094601035118103,
+      "float_max": 0.27572593092918396,
+      "integer_min": -20281,
+      "integer_max": 18070
+    },
+    "fc_weight": {
+      "shape": [
+        10,
+        48
+      ],
+      "count": 480,
+      "bits": 16,
+      "scale": 256,
+      "float_min": -0.870122492313385,
+      "float_max": 0.45756077766418457,
+      "integer_min": -223,
+      "integer_max": 117
+    },
+    "fc_bias": {
+      "shape": [
+        10
+      ],
+      "count": 10,
+      "bits": 32,
+      "scale": 65536,
+      "float_min": -0.18143437802791595,
+      "float_max": 0.22349442541599274,
+      "integer_min": -11890,
+      "integer_max": 14647
+    }
+  },
+  "total_parameters": 796
+}
